@@ -2,7 +2,7 @@
 
 # Hala Essam
 
-### Full-Stack Developer · React · Next.js · Angular · Node.js
+### Frontend Developer · React · Next.js · Angular · TypeScript
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hala-essam)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hlaaessam)
@@ -16,9 +16,11 @@
 
 ## About Me
 
-Full-Stack Developer specializing in **React**, **Next.js**, and **Node.js**, with hands-on experience building scalable web applications and RESTful APIs. Currently contributing to enterprise-grade projects at **Taha World**, including a real-time fleet analytics dashboard serving 10,000+ global users and a multi-platform property management system.
+Frontend Developer with 2+ years of experience building responsive, component-driven web applications with **React**, **Next.js**, and **Angular**. I've worked on a real-time fleet analytics dashboard monitoring 100+ vessels, a multi-platform property management system, and e-commerce experiences.
 
-I care about clean architecture, performance optimization, and building experiences that are both fast and intuitive. My background in **Medical Informatics** gives me an edge in data-driven, IoT-integrated, and healthcare-adjacent systems.
+I also have working knowledge of **Node.js** and **Express.js**, which lets me build and consume REST APIs (JWT auth, role-based access, MongoDB) and collaborate smoothly with backend teams.
+
+I care about clean architecture, performance, and interfaces that are fast and intuitive. My background in **Medical Informatics** gives me an edge in data-driven and healthcare-adjacent systems.
 
 ---
 
@@ -37,7 +39,7 @@ I care about clean architecture, performance optimization, and building experien
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
 
-### Backend & Databases
+### Backend Knowledge
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
@@ -47,8 +49,8 @@ I care about clean architecture, performance optimization, and building experien
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 <div align="center">
 
